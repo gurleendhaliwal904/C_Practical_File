@@ -1,0 +1,3 @@
+C is a programming language.
+C is easy to learn.
+I like C programming.
